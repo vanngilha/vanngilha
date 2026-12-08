@@ -1,11 +1,14 @@
-<h2>Christopher Oliveira</h2>
+### Christopher Oliveira
 
-**Software Developer · PHP** · Ilhabela, SP · remoto
+Software Developer · PHP — Ilhabela, SP · remoto
 
-Trabalho com PHP desde 2020 em sistemas de gestão pública que rodam em produção todos os dias: núcleo em PHP sem framework com MySQL e módulos novos em Laravel. Fora disso, construo produtos do zero ao deploy. O atual é o Guivya, um marketplace de passeios em Laravel 12 e PostgreSQL com pagamento por PIX e cartão, filas e tempo real (573 testes, CI em PHP 8.2 a 8.4).
+Desde 2020 atuo na iiBrasil no sistema de gestão tributária usado por prefeituras para administrar a arrecadação dos municípios. Sistema grande, em produção todos os dias, com PHP, MySQL e Laravel.
 
-Foco em backend: APIs REST, integrações de pagamento, filas e refatoração de legado sem parar a operação. Uso IA (Claude Code) no dia a dia, com revisão, teste e CI antes de subir qualquer coisa.
+**Foco**  
+Backend · regras de negócio · APIs REST · integrações · performance de banco · evolução de código legado sem parar a operação
 
-**[chrisoliveira.dev](https://www.chrisoliveira.dev)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/chriisoliveira) &nbsp;·&nbsp; [ceo@chrisoliveira.dev](mailto:ceo@chrisoliveira.dev)
+**Stack**  
+`PHP` `Laravel` `MySQL` `PostgreSQL` `Docker` `Nginx` `Linux` `Git` `JavaScript` `TypeScript`
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,docker,nginx,linux,githubactions,js,ts&theme=light" alt="PHP, Laravel, MySQL, PostgreSQL, Docker, Nginx, Linux, GitHub Actions, JavaScript, TypeScript"/>
+**Contato**  
+[chrisoliveira.dev](https://www.chrisoliveira.dev) · [LinkedIn](https://www.linkedin.com/in/chriisoliveira) · [ceo@chrisoliveira.dev](mailto:ceo@chrisoliveira.dev)
