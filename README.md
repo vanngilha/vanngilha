@@ -1,9 +1,11 @@
 <h2>Christopher Oliveira</h2>
 
-**Desenvolvedor backend · PHP, Laravel e PostgreSQL** · Ilhabela, SP
+**Software Developer · PHP** · Ilhabela, SP · remoto
 
-Mantenho sistemas de gestão pública em produção desde 2020 e construo produtos do zero ao deploy. Agora estou no Guivya, um marketplace de passeios com pagamento e tempo real. Projetos, decisões técnicas e contato estão no portfólio.
+Trabalho com PHP desde 2020 em sistemas de gestão pública que rodam em produção todos os dias: núcleo em PHP sem framework com MySQL e módulos novos em Laravel. Fora disso, construo produtos do zero ao deploy. O atual é o Guivya, um marketplace de passeios em Laravel 12 e PostgreSQL com pagamento por PIX e cartão, filas e tempo real (573 testes, CI em PHP 8.2 a 8.4).
+
+Foco em backend: APIs REST, integrações de pagamento, filas e refatoração de legado sem parar a operação. Uso IA (Claude Code) no dia a dia, com revisão, teste e CI antes de subir qualquer coisa.
 
 **[chrisoliveira.dev](https://www.chrisoliveira.dev)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/chriisoliveira) &nbsp;·&nbsp; [ceo@chrisoliveira.dev](mailto:ceo@chrisoliveira.dev)
 
-<img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,docker,nginx,linux,githubactions,js,ts,react,nextjs&theme=light" alt="PHP, Laravel, PostgreSQL, MySQL, Docker, Nginx, Linux, GitHub Actions, JavaScript, TypeScript, React, Next.js"/>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,docker,nginx,linux,githubactions,js,ts&theme=light" alt="PHP, Laravel, MySQL, PostgreSQL, Docker, Nginx, Linux, GitHub Actions, JavaScript, TypeScript"/>
