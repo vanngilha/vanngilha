@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Christopher Oliveira · Software Developer · PHP" width="100%"/>
+<img src="assets/banner.png" alt="Christopher Oliveira · Software Engineer · PHP" width="100%"/>
 
 <p>
   <a href="https://www.chrisoliveira.dev"><img src="https://img.shields.io/badge/Portfolio-chrisoliveira.dev-2f3a70?style=flat-square" alt="Portfolio"/></a>
@@ -7,7 +7,7 @@
   <a href="https://www.chrisoliveira.dev/assets/Christopher_CV_en.pdf"><img src="https://img.shields.io/badge/Resume-PDF-8f9be0?style=flat-square" alt="Resume (PDF)"/></a>
 </p>
 
-Software developer with **6+ years of PHP**. Since 2020 I've worked at **iiBrasil** on the tax management system that **city governments in Brazil** use to run municipal revenue: a large system in daily production, built with PHP, MySQL and Laravel.
+Software engineer with **6+ years of PHP**. Since 2020 I've worked at **iiBrasil** on the tax management system that **city governments in Brazil** use to run municipal revenue: a large system in daily production, built with PHP, MySQL and Laravel.
 
 Outside iiBrasil I build the projects of **[Fluvi](https://fluvitech.com.br)**, our web studio for sites and systems, from briefing to deploy.
 
